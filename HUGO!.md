@@ -1,12 +1,3 @@
-# Содержание
-
-- [Необходимый софт](#НС)
-- [Переменные среды](ПС)
-  - [Проверка работоспособности](#-)
-- [Создание нового сайта](#--)
-- [Деплой](#)
-- [Открытие сайта](#-)
-
 ### Необходимый софт
 
 - [git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
@@ -25,7 +16,7 @@ scoop install hugo-extended
 ```
 - [hugo](https://github.com/gohugoio/hugo/releases/download/v0.110.0/hugo_extended_0.110.0_windows-amd64.zip) скачать и разархивировать
 
-### Переменные среды <div id='ПС'/>
+### Переменные среды
 
 <details close>
 <summary>Мой компьютер -> Свойства -> Дополнительные параметры системы -> Переменные среды...</summary>
