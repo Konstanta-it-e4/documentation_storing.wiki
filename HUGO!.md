@@ -53,7 +53,7 @@ hugo version
 
 `Выполнять в git bash`
 
-- Клонировать созданный проект ERP4FOOD в новую папку
+- Клонировать к себе проект ERP4FOOD в новую папку
 ```
 git clone https://github.com/Konstanta-it-e4/documentation_storing.git
 ```
