@@ -4,7 +4,7 @@
 - [Go](https://go.dev/doc/install) версии 1.18 и выше
 - Scoop
 
-`Выполнять в Powershell`
+`Выполнять в Powershell !Не под админом`
 ```
 Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
 ```
